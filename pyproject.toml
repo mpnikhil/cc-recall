@@ -15,6 +15,9 @@ dependencies = [
 index-sessions = "claude_memory.index:main"
 search-sessions = "claude_memory.search:main"
 index-new = "claude_memory.incremental_index:main"
+synthesize-insights = "claude_memory.synthesize:main"
+backfill-insights = "claude_memory.backfill:main"
+backfill-auto = "claude_memory.backfill_auto:main"
 
 [build-system]
 requires = ["hatchling"]

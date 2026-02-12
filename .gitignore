@@ -26,9 +26,8 @@ venv/
 ENV/
 env/
 
-# ChromaDB
+# ChromaDB (generated during indexing)
 chroma_db/
-*.db
 
 # IDE
 .vscode/
@@ -48,3 +47,9 @@ htmlcov/
 # Environment
 .env
 .env.local
+
+# Downloaded/cloned projects (examples)
+claude-mem/
+
+# Logs
+excalidraw.log
